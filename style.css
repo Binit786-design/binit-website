@@ -540,15 +540,6 @@ PROFESSIONAL EXPERIENCE
     background: var(--gold);
 }
 
-.experience-note {
-    color: #999999;
-    font-size: 11px;
-    line-height: 1.6;
-    margin-top: auto;
-    padding: 13px 14px;
-    border-left: 2px solid var(--gold);
-    background: rgba(255, 255, 255, 0.025);
-}
 
 /* ================================
 ENGINEERING PROJECTS
@@ -556,7 +547,7 @@ ENGINEERING PROJECTS
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     align-items: stretch;
 }
@@ -623,7 +614,23 @@ ENGINEERING PROJECTS
     margin-bottom: 16px;
 }
 
-.project-card > p:not(.project-location):not(.project-note) {
+.project-context,
+.project-card > .project-context {
+    color: #999999;
+    font-size: 11px;
+    line-height: 1.55;
+    margin: -2px 0 14px;
+}
+
+.section-intro {
+    max-width: 760px;
+    margin-top: 18px;
+    color: #a7a7a7;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.project-card > p:not(.project-location):not(.project-context) {
     color: #c0c0c0;
     font-size: 13px;
     line-height: 1.7;
@@ -690,15 +697,6 @@ ENGINEERING PROJECTS
     background: var(--gold);
 }
 
-.project-note {
-    color: #999999;
-    font-size: 11px;
-    line-height: 1.6;
-    margin-top: auto;
-    padding: 13px 14px;
-    border-left: 2px solid var(--gold);
-    background: rgba(255, 255, 255, 0.025);
-}
 
 /* ================================
 SKILLS
@@ -938,7 +936,7 @@ CONTACT
 ================================ */
 
 .contact-container {
-    max-width: 900px;
+    max-width: 1200px;
     margin: auto;
     text-align: center;
 }
@@ -1076,13 +1074,9 @@ RESPONSIVE NAVIGATION & LAYOUT
     .project-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    .project-card:last-child {
-        grid-column: 1 / -1;
-    }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 760px) {
     .contact-links {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1123,10 +1117,6 @@ RESPONSIVE NAVIGATION & LAYOUT
 
     .project-grid {
         grid-template-columns: 1fr;
-    }
-
-    .project-card:last-child {
-        grid-column: auto;
     }
 
     .poetry-grid {
