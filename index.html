@@ -5,32 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
+
 <title>Binit Binitesh Chand | Personal Website</title>
 
-<meta name="description" content="Personal website of Binit Binitesh Chand, an Electrical Engineering student from Lautoka, Fiji.">
+<meta name="description" content="Binit Chand is an Electrical Engineering (Honours) student at Fiji National University, with academic project experience and industrial exposure in electrical work and aircraft maintenance planning.">
 
 <link rel="stylesheet" href="style.css">
-```
+
 
 </head>
 
 <body>
 
-```
+
 <!-- ================= NAVIGATION ================= -->
 
 <header>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="#home" aria-label="Binit Chand home">BINIT<span>.</span></a>
 
-        <div class="logo">
-            BINIT<span>.</span>
-        </div>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu"
+                aria-controls="primary-navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
 
-        <ul class="nav-links">
+        <ul class="nav-links" id="primary-navigation">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#journey">Journey</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#interests">Interests</a></li>
             <li><a href="#philosophy">Philosophy</a></li>
@@ -38,7 +42,6 @@
             <li><a href="#gallery">Gallery</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-
     </nav>
 </header>
 
@@ -57,11 +60,16 @@
         </h1>
 
         <p class="hero-description">
-            Electrical Engineering Student • Innovator • Dreamer • Aviation Enthusiast
+            Electrical Engineering (Honours) Student • Emerging Engineer • Aviation Enthusiast
+        </p>
+
+        <p class="hero-support">
+            Interested in electrical power systems, electronics, practical engineering design
+            and aviation maintenance planning.
         </p>
 
         <p class="location">
-            📍 Lautoka, Fiji
+            📍 Fiji
         </p>
 
         <div class="hero-buttons">
@@ -94,31 +102,36 @@
     <div class="about-grid">
 
         <div class="about-text">
-
             <p>
-                I am <strong>Binit Binitesh Chand</strong>, a passionate and ambitious
-                student from Lautoka, Fiji. I am currently pursuing a
-                <strong>Bachelor's Degree in Electrical Engineering (Honours)</strong>
-                at the Fiji National University.
+                I am <strong>Binit Binitesh Chand</strong>, an Electrical Engineering
+                (Honours) student at <strong>Fiji National University</strong>. My academic
+                interests include electrical circuit design, power systems, renewable energy,
+                electronic systems and practical engineering applications.
             </p>
 
             <p>
-                My journey has been shaped by discipline, curiosity, hard work,
-                and a constant desire to learn and improve. I enjoy exploring
-                technology, innovation, business, aviation, music, travel,
-                movies, and the beauty of nature.
+                I enjoy taking engineering concepts beyond theory through calculations,
+                simulation, circuit development and project work. My academic projects have
+                allowed me to explore grid-connected solar PV design, embedded gas detection
+                and analogue electronic circuits.
             </p>
 
             <p>
-                I believe that success is achieved when effort is combined
-                with sincerity, purpose, determination, and faith.
+                Through industrial attachment, I have gained exposure to electrical work and
+                aircraft maintenance planning within an aviation engineering environment.
+                I value accuracy, safety, continuous learning and the ability to work
+                responsibly as part of a team.
             </p>
 
+            <p>
+                Outside engineering, I enjoy technology, aviation, music, travel, movies,
+                innovation and the natural environment. I believe meaningful progress comes
+                from curiosity, discipline, sincerity and consistent effort.
+            </p>
         </div>
 
 
         <div class="personal-card">
-
             <h3>Personal Details</h3>
 
             <div class="detail">
@@ -137,8 +150,8 @@
             </div>
 
             <div class="detail">
-                <span>Field</span>
-                <strong>Electrical Engineering</strong>
+                <span>Degree</span>
+                <strong>Electrical Engineering (Honours)</strong>
             </div>
 
             <div class="detail">
@@ -146,6 +159,10 @@
                 <strong>Fiji National University</strong>
             </div>
 
+            <div class="detail">
+                <span>Membership</span>
+                <strong>Engineers Australia – Student Member</strong>
+            </div>
         </div>
 
     </div>
@@ -249,6 +266,20 @@
 
 
         <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <span>Industrial Attachment</span>
+                <h3>Fiji Airways</h3>
+                <p>
+                    Gained exposure to aircraft maintenance planning within the Engineering
+                    Maintenance Department, including Engineering Planning workflows,
+                    maintenance records and work-package documentation.
+                </p>
+            </div>
+        </div>
+
+
+        <div class="timeline-item">
 
             <div class="timeline-dot"></div>
 
@@ -259,7 +290,7 @@
                 <h3>Engineers Australia</h3>
 
                 <p>
-                    Joined as a <strong>Student Member of Engineers Australia</strong>,
+                    Became a <strong>Student Member of Engineers Australia</strong>,
                     further connecting my academic journey with the
                     professional engineering community.
                 </p>
@@ -273,59 +304,182 @@
 </section>
 
 
+<!-- ================= ENGINEERING PROJECTS ================= -->
+
+<section id="projects" class="section">
+    <div class="section-title">
+        <p>DESIGN, DEVELOPMENT & APPLICATION</p>
+        <h2>Selected Engineering Projects</h2>
+    </div>
+
+    <div class="project-grid">
+        <article class="project-card">
+            <div class="project-category">Renewable Energy · Academic Design</div>
+            <h3>Proposed 5-Hectare Grid-Tied Solar Farm</h3>
+            <p class="project-location">Waimalika, Sabeto, Western Viti Levu, Fiji</p>
+            <p>
+                An academic design study for a proposed grid-connected solar PV farm.
+                The design explores PV array layout, module arrangement, tilt and spacing,
+                string configuration, inverter integration and generation estimation.
+            </p>
+            <div class="project-specs">
+                <div><strong>3.861 MWp</strong><span>Proposed DC capacity</span></div>
+                <div><strong>5 hectares</strong><span>Project site area</span></div>
+                <div><strong>18°</strong><span>Proposed module tilt</span></div>
+            </div>
+            <p class="project-note">Design proposal only; this project is not presented as a constructed or commissioned solar farm.</p>
+        </article>
+
+        <article class="project-card">
+            <div class="project-category">Embedded Systems · Electronics</div>
+            <h3>PIC-Based LPG Gas Detection System</h3>
+            <p>
+                Embedded-system project work exploring LPG leak detection using an
+                MQ-series gas sensor and a PIC16F877A microcontroller, with local
+                warning and display functions.
+            </p>
+            <ul class="project-points">
+                <li>PIC16F877A microcontroller</li>
+                <li>MQ-series gas sensor interfacing</li>
+                <li>LCD indication and buzzer alert logic</li>
+                <li>CCS C programming and Proteus project work</li>
+            </ul>
+            <p class="project-note">Presented as academic project development, not as a certified gas-safety product.</p>
+        </article>
+
+        <article class="project-card">
+            <div class="project-category">Analogue Electronics · Circuit Design</div>
+            <h3>Wien Bridge Oscillator</h3>
+            <p>
+                Circuit design and laboratory work involving a Wien Bridge oscillator,
+                with a focus on frequency selection and amplitude stabilisation using
+                a JFET-based control approach.
+            </p>
+            <ul class="project-points">
+                <li>Design target: approximately 2.1 kHz</li>
+                <li>Oscillation and stability considerations</li>
+                <li>JFET-based amplitude control approach</li>
+                <li>Multisim analysis and practical testing</li>
+            </ul>
+        </article>
+    </div>
+</section>
+
+
+<!-- ================= PROFESSIONAL EXPERIENCE ================= -->
+
+<section id="experience" class="section dark-section">
+    <div class="section-title">
+        <p>INDUSTRIAL EXPOSURE</p>
+        <h2>Professional Experience</h2>
+    </div>
+
+    <div class="experience-grid">
+        <article class="experience-card">
+            <div class="experience-topline">
+                <span class="experience-type">Aircraft Engineering</span>
+                <span class="experience-period">Industrial Attachment</span>
+            </div>
+            <h3>Fiji Airways</h3>
+            <h4>Aircraft Maintenance Planning Engineering Intern</h4>
+            <p class="experience-department">Engineering Maintenance Department · Engineering Planning</p>
+            <ul>
+                <li>Familiarised with aircraft maintenance planning procedures and the use of AMOS and AIMS.</li>
+                <li>Supported the checking, organisation and handling of work-package documents and authorisation records.</li>
+                <li>Observed the preparation, verification and closure of work packages and task cards.</li>
+                <li>Learned how flight hours, flight cycles and calendar limits contribute to maintenance forecasting.</li>
+                <li>Gained exposure to MEL/MMEL concepts and related maintenance-planning documentation.</li>
+            </ul>
+            <p class="experience-note">Experience described reflects supervised learning, observation and assigned support activities.</p>
+        </article>
+
+        <article class="experience-card">
+            <div class="experience-topline">
+                <span class="experience-type">Electrical Work</span>
+                <span class="experience-period">Industrial Attachment</span>
+            </div>
+            <h3>Sparky Electric Pte Limited</h3>
+            <h4>Trainee Electrician</h4>
+            <p class="experience-department">Electrical installation and workplace experience</p>
+            <ul>
+                <li>Gained hands-on workplace exposure to electrical activities and installation practices.</li>
+                <li>Developed awareness of safe working practices and professional expectations in an electrical work environment.</li>
+                <li>Strengthened teamwork, punctuality and the ability to follow instructions and procedures.</li>
+            </ul>
+            <p class="experience-note">Specific installation tasks can be added where they are supported by your logbook.</p>
+        </article>
+    </div>
+</section>
+
+
 <!-- ================= SKILLS ================= -->
 
 <section id="skills" class="section">
-
     <div class="section-title">
         <p>WHAT I BRING</p>
-        <h2>Key Skills</h2>
+        <h2>Technical Skills & Knowledge</h2>
     </div>
-
 
     <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-icon">✍️</div>
-            <h3>Academic Writing</h3>
+        <article class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>Electrical Engineering</h3>
             <p>
-                Communicating ideas clearly through structured
-                academic and technical writing.
+                Circuit analysis, electrical measurements, fundamental power systems
+                concepts, electrical safety and practical engineering principles.
             </p>
-        </div>
+        </article>
 
-
-        <div class="skill-card">
-            <div class="skill-icon">🔄</div>
-            <h3>Adaptability</h3>
+        <article class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Engineering Software</h3>
             <p>
-                Adjusting to new environments, challenges,
-                and opportunities.
+                Academic and project use of MATLAB, Multisim, Proteus and AutoCAD
+                for calculations, circuit simulation and technical design work.
             </p>
-        </div>
+        </article>
 
+        <article class="skill-card">
+            <div class="skill-icon">🔌</div>
+            <h3>Electronics & Embedded Systems</h3>
+            <p>
+                Electronic circuit development, PIC microcontroller applications,
+                sensor interfacing and introductory CCS C programming.
+            </p>
+        </article>
 
-        <div class="skill-card">
+        <article class="skill-card">
+            <div class="skill-icon">✈️</div>
+            <h3>Aviation Maintenance Planning</h3>
+            <p>
+                Industrial exposure to aircraft work packages, maintenance records,
+                flight-hour and cycle monitoring, AMOS and AIMS.
+            </p>
+        </article>
+
+        <article class="skill-card">
+            <div class="skill-icon">📝</div>
+            <h3>Technical Communication</h3>
+            <p>
+                Technical documentation, academic writing, presenting engineering
+                work and organising project information.
+            </p>
+        </article>
+
+        <article class="skill-card">
             <div class="skill-icon">🧩</div>
-            <h3>Problem Solving</h3>
+            <h3>Problem-Solving & Teamwork</h3>
             <p>
-                Approaching challenges with logical thinking,
-                patience, and determination.
+                Applying logical analysis, calculations and structured troubleshooting;
+                working with others and adapting to new environments.
             </p>
-        </div>
-
-
-        <div class="skill-card">
-            <div class="skill-icon">🧠</div>
-            <h3>Learning New Skills</h3>
-            <p>
-                Continuously developing knowledge and exploring
-                new areas of interest.
-            </p>
-        </div>
-
+        </article>
     </div>
 
+    <p class="skills-disclaimer">
+        The tools and areas listed reflect academic use or industrial exposure;
+        they are not presented as formal proficiency certifications.
+    </p>
 </section>
 
 
@@ -608,19 +762,19 @@
     <div class="gallery-grid">
 
         <div class="gallery-item">
-            <img src="images/photo1.jpg" alt="Binit Chand photo">
+            <img src="Images/photo1.jpg" alt="Binit Chand – personal gallery photograph">
         </div>
 
         <div class="gallery-item">
-            <img src="images/photo2.jpg" alt="Binit Chand photo">
+            <img src="Images/photo2.jpg" alt="Binit Chand – personal gallery photograph">
         </div>
 
         <div class="gallery-item">
-            <img src="images/photo3.jpg" alt="Binit Chand photo">
+            <img src="Images/photo3.jpg" alt="Binit Chand – personal gallery photograph">
         </div>
 
         <div class="gallery-item">
-            <img src="images/photo4.jpg" alt="Binit Chand photo">
+            <img src="Images/photo4.jpg" alt="Binit Chand – personal gallery photograph">
         </div>
 
     </div>
@@ -659,7 +813,7 @@
             </a>
 
 
-            <a href="https://www.facebook.com/binit.chand.908" target="_blank" class="contact-card">
+            <a href="https://www.facebook.com/binit.chand.908" target="_blank" rel="noopener noreferrer" class="contact-card">
                 <span>f</span>
                 <div>
                     <small>Facebook</small>
@@ -668,11 +822,19 @@
             </a>
 
 
-            <a href="https://www.instagram.com/kbinit_.fj" target="_blank" class="contact-card">
+            <a href="https://www.instagram.com/kbinit_.fj" target="_blank" rel="noopener noreferrer" class="contact-card">
                 <span>◎</span>
                 <div>
                     <small>Instagram</small>
                     <strong>@kbinit_.fj</strong>
+                </div>
+            </a>
+
+            <a href="https://github.com/Binit786-design" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span>⌘</span>
+                <div>
+                    <small>GitHub</small>
+                    <strong>Binit786-design</strong>
                 </div>
             </a>
 
@@ -705,46 +867,46 @@
 <!-- ================= JAVASCRIPT ================= -->
 
 <script>
+    // Change navigation background when scrolling.
+    const navbar = document.querySelector(".navbar");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-    // Change navigation background when scrolling
-
-    window.addEventListener("scroll", function() {
-
-        const navbar = document.querySelector(".navbar");
-
+    window.addEventListener("scroll", function () {
         if (window.scrollY > 50) {
             navbar.classList.add("scrolled");
         } else {
             navbar.classList.remove("scrolled");
         }
-
     });
 
+    // Accessible mobile navigation.
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+    });
 
-    // Smooth scrolling for navigation links
-
-    document.querySelectorAll('a[href^="#"]').forEach(function(link) {
-
-        link.addEventListener("click", function(event) {
-
-            event.preventDefault();
-
-            const target = document.querySelector(this.getAttribute("href"));
+    // Smooth scrolling and automatic menu closing.
+    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener("click", function (event) {
+            const targetId = this.getAttribute("href");
+            const target = document.querySelector(targetId);
 
             if (target) {
-
-                target.scrollIntoView({
-                    behavior: "smooth"
-                });
-
+                event.preventDefault();
+                target.scrollIntoView({ behavior: "smooth" });
+                navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
             }
-
         });
-
     });
-
 </script>
-```
+
 
 </body>
 </html>
