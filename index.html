@@ -10,7 +10,7 @@
 
 <meta name="description" content="Binit Chand is an Electrical Engineering (Honours) student at Fiji National University, with academic project experience and industrial exposure in electrical work and aircraft maintenance planning.">
 
-<link rel="stylesheet" href="style.css?v=20261228-2">
+<link rel="stylesheet" href="style.css?v=20261228-projects-3">
 
 
 </head>
@@ -303,60 +303,88 @@
 
 <section id="projects" class="section">
     <div class="section-title">
-        <p>DESIGN, DEVELOPMENT & APPLICATION</p>
-        <h2>Selected Engineering Projects</h2>
+        <p>ACADEMIC & TEAM PROJECTS</p>
+        <h2>My Engineering Projects</h2>
+        <div class="section-intro">
+            Engineering design, development and analysis work completed as part of my studies
+            at Fiji National University, including collaborative project work.
+        </div>
     </div>
 
     <div class="project-grid">
+
         <article class="project-card">
-            <div class="project-category">Renewable Energy · Academic Design</div>
+            <div class="project-category">IoT · Embedded Systems · Smart Infrastructure</div>
+            <h3>Design and Development of an IoT-Based Smart Street Light Monitoring, Fault Detection and Control System</h3>
+            <p class="project-context">PEB701 Design Project II · 2026 · Team project with Shivnesh Deo</p>
+            <p>
+                Developed an ESP32-based smart street-light system combining automatic day/night
+                operation, motion-responsive brightness control, lamp-fault detection and IoT
+                monitoring. The work brought together embedded hardware, control logic and a
+                web-based monitoring interface.
+            </p>
+            <ul class="project-points">
+                <li>ESP32 master and lighting-node development</li>
+                <li>LDR-based ambient-light sensing and PIR-based activity detection</li>
+                <li>PWM lighting control and lamp-fault detection</li>
+                <li>Local Wi-Fi web dashboard, monitoring records and camera interface</li>
+                <li>PCB development, hardware integration and system testing</li>
+            </ul>
+        </article>
+
+        <article class="project-card">
+            <div class="project-category">Renewable Energy · Large-Scale PV Design</div>
             <h3>Proposed 5-Hectare Grid-Tied Solar Farm</h3>
+            <p class="project-context">PEB601 Design Project I · 2025 · Solar Pioneers team</p>
             <p class="project-location">Waimalika, Sabeto, Western Viti Levu, Fiji</p>
             <p>
-                An academic design study for a proposed grid-connected solar PV farm.
-                The design explores PV array layout, module arrangement, tilt and spacing,
-                string configuration, inverter integration and generation estimation.
+                Designed a proposed grid-connected solar farm layout for a five-hectare site,
+                covering PV module arrangement, mounting-frame layout, north-facing tilt,
+                string configuration, inverter integration and estimated energy generation.
             </p>
             <div class="project-specs">
                 <div><strong>3.861 MWp</strong><span>Proposed DC capacity</span></div>
-                <div><strong>5 hectares</strong><span>Project site area</span></div>
-                <div><strong>18°</strong><span>Proposed module tilt</span></div>
+                <div><strong>7,020</strong><span>550 W PV modules</span></div>
+                <div><strong>7.64 GWh</strong><span>Estimated annual generation</span></div>
             </div>
-            <p class="project-note">Design proposal only; this project is not presented as a constructed or commissioned solar farm.</p>
+            <p class="project-context">Design parameters include a proposed 18° module tilt facing true north.</p>
         </article>
 
         <article class="project-card">
-            <div class="project-category">Embedded Systems · Electronics</div>
-            <h3>PIC-Based LPG Gas Detection System</h3>
+            <div class="project-category">Embedded Systems · Gas Detection</div>
+            <h3>PIC-Based LPG Gas Leakage Detection System</h3>
+            <p class="project-context">EEB741 Embedded System Design · 2026 · Team project</p>
             <p>
-                Embedded-system project work exploring LPG leak detection using an
-                MQ-series gas sensor and a PIC16F877A microcontroller, with local
-                warning and display functions.
+                Designed a gas-leakage detection system using an MQ-2 gas sensor and PIC16F877A
+                microcontroller. The controller reads the sensor signal through its ADC and
+                compares it with a preset threshold to activate audible and visual warnings.
             </p>
             <ul class="project-points">
-                <li>PIC16F877A microcontroller</li>
-                <li>MQ-series gas sensor interfacing</li>
-                <li>LCD indication and buzzer alert logic</li>
-                <li>CCS C programming and Proteus project work</li>
+                <li>PIC16F877A microcontroller and MQ-2 gas sensor</li>
+                <li>ADC-based sensor reading and threshold detection</li>
+                <li>Buzzer, LED and 16×2 LCD warning indications</li>
+                <li>CCS C programming and Proteus VSM simulation/testing</li>
             </ul>
-            <p class="project-note">Presented as academic project development, not as a certified gas-safety product.</p>
         </article>
 
         <article class="project-card">
-            <div class="project-category">Analogue Electronics · Circuit Design</div>
-            <h3>Wien Bridge Oscillator</h3>
+            <div class="project-category">Renewable Energy · HOMER Grid Modelling</div>
+            <h3>Grid-Connected Rooftop Solar PV System for Mobil Samabula Using HOMER Grid</h3>
+            <p class="project-context">EEB713 Power Transmission & Distribution · 2026 · Team project</p>
             <p>
-                Circuit design and laboratory work involving a Wien Bridge oscillator,
-                with a focus on frequency selection and amplitude stabilisation using
-                a JFET-based control approach.
+                Assessed the electricity demand and rooftop suitability of Mobil Samabula Service
+                Station, then modelled a grid-connected rooftop PV system in HOMER Grid to
+                examine its technical and economic performance.
             </p>
             <ul class="project-points">
-                <li>Design target: approximately 2.1 kHz</li>
-                <li>Oscillation and stability considerations</li>
-                <li>JFET-based amplitude control approach</li>
-                <li>Multisim analysis and practical testing</li>
+                <li>Electrical load assessment and hourly load-profile development</li>
+                <li>Rooftop area assessment and PV system configuration</li>
+                <li>HOMER Grid modelling and grid-connected PV scenario analysis</li>
+                <li>EV-charging and battery-storage scenarios</li>
+                <li>Distribution-line loss, voltage-regulation and efficiency calculations</li>
             </ul>
         </article>
+
     </div>
 </section>
 
@@ -385,7 +413,6 @@
                 <li>Learned how flight hours, flight cycles and calendar limits contribute to maintenance forecasting.</li>
                 <li>Gained exposure to MEL/MMEL concepts and related maintenance-planning documentation.</li>
             </ul>
-            <p class="experience-note">Experience described reflects supervised learning, observation and assigned support activities.</p>
         </article>
 
         <article class="experience-card">
@@ -398,10 +425,10 @@
             <p class="experience-department">Electrical installation and workplace experience</p>
             <ul>
                 <li>Gained hands-on workplace exposure to electrical activities and installation practices.</li>
+                <li>Developed good practical knowledge of building electrical installations, including domestic house wiring.</li>
                 <li>Developed awareness of safe working practices and professional expectations in an electrical work environment.</li>
                 <li>Strengthened teamwork, punctuality and the ability to follow instructions and procedures.</li>
             </ul>
-            <p class="experience-note">Specific installation tasks can be added where they are supported by your logbook.</p>
         </article>
     </div>
 </section>
